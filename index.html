@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            width: 100%;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 4em;
+            margin-bottom: 10px;
+            text-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .game-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .game-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.4);
+        }
+
+        .game-card a {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .game-icon {
+            font-size: 4em;
+            padding: 40px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .game-card:nth-child(2) .game-icon {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+
+        .game-card:nth-child(3) .game-icon {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+
+        .game-info {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .game-info h2 {
+            font-size: 1.8em;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .game-info p {
+            color: #666;
+            font-size: 0.95em;
+            margin-bottom: 20px;
+        }
+
+        .game-info button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .game-card:nth-child(2) .game-info button {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+
+        .game-card:nth-child(3) .game-info button {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+
+        .game-info button:hover {
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 2.5em;
+            }
+
+            .games-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎮 GAME HUB</h1>
+            <p>Pilih game favoritmu dan mulai bermain</p>
+        </div>
+
+        <div class="games-grid">
+            <!-- Snake Game -->
+            <div class="game-card">
+                <a href="snake.html">
+                    <div class="game-icon">🐍</div>
+                    <div class="game-info">
+                        <h2>Snake</h2>
+                        <p>Kendalikan ular, kumpulkan makanan, hindari dinding</p>
+                        <button>Play Now</button>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Match 3 Game -->
+            <div class="game-card">
+                <a href="match3.html">
+                    <div class="game-icon">💎</div>
+                    <div class="game-info">
+                        <h2>Match 3</h2>
+                        <p>Tukar gems, buat kombinasi, menangkan poin tinggi</p>
+                        <button>Play Now</button>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Sudoku Game -->
+            <div class="game-card">
+                <a href="sudoku.html">
+                    <div class="game-icon">🔢</div>
+                    <div class="game-info">
+                        <h2>Sudoku</h2>
+                        <p>Selesaikan puzzle, gunakan logika, test otakmu</p>
+                        <button>Play Now</button>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
